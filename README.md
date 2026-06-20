@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BrewNest Café Admin Dashboard ☕
 
-## Getting Started
+A premium, full-featured admin dashboard for a **QR-based café food ordering system** — built with **Next.js 16**, **Tailwind CSS v4**, and **TypeScript**.
 
-First, run the development server:
+![Dashboard](https://images.unsplash.com/photo-1514190051997-0f6f39ca5cde?w=1200&h=600&fit=crop)
+
+## ✨ Features
+
+| Feature | Description |
+|---|---|
+| 🔐 **Authentication** | Email/password login with protected routes |
+| 📊 **Dashboard Overview** | 6 stat cards + 4 interactive charts |
+| 📦 **Orders Management** | Live order cards with status workflow |
+| 🔔 **Real-time Updates** | New orders every 30s with notification sound |
+| 🍕 **Menu Management** | Add/edit/delete items with image upload |
+| 🏷️ **Category Management** | Icon & color picker CRUD |
+| 📈 **Analytics** | Revenue trends, best sellers, peak hours |
+| 👥 **Customers** | Sortable table with order history |
+| 👨‍🍳 **Kitchen Display** | Full-screen color-coded order board |
+| ⚙️ **Settings** | Café config, branding, taxes, hours |
+
+## 🚀 Getting Started
 
 ```bash
+# Install dependencies
+npm install
+
+# Start development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🔑 Demo Credentials
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Role | Email | Password |
+|---|---|---|
+| Admin | admin@brewnest.cafe | admin123 |
+| Owner | owner@brewnest.cafe | owner123 |
+| Staff | staff@brewnest.cafe | staff123 |
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework**: Next.js 16 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4
+- **Charts**: Recharts
+- **Icons**: Lucide React
+- **Forms**: React Hook Form + Zod
+- **Notifications**: react-hot-toast
+- **State**: React Context API
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📁 Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+cafe-admin/
+├── app/
+│   ├── dashboard/          # Protected dashboard routes
+│   │   ├── orders/
+│   │   ├── menu/
+│   │   ├── categories/
+│   │   ├── analytics/
+│   │   ├── customers/
+│   │   └── settings/
+│   ├── kitchen/            # Standalone kitchen display
+│   └── login/
+├── components/
+│   ├── layout/             # Sidebar, Topbar
+│   ├── dashboard/          # StatCard, Charts
+│   ├── orders/             # OrderCard
+│   └── menu/               # MenuItemForm
+├── contexts/               # AuthContext, OrderContext
+├── data/                   # Mock data
+├── lib/                    # Utils, validators
+└── types/                  # TypeScript types
+```
 
-## Deploy on Vercel
+## 📄 License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT © 2024 BrewNest Café Management System
